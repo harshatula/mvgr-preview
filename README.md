@@ -1,23 +1,10 @@
 # MVGR App — 70-20-10 Redesign Interactive Preview
 
-Private interactive browser preview of the redesigned **MVGR College of Engineering (Autonomous)** native Android Jetpack Compose app (`com.aswin.mvgr`, `v1.0.16`).
+Live interactive browser preview of the redesigned **MVGR College of Engineering (Autonomous)** native Android Jetpack Compose app (`com.aswin.mvgr`, `v1.0.16`).
 
-**Private Live Preview (Cloudflare Access):** https://mvgr-preview.pages.dev/
+**Live Preview:** https://harshatula.github.io/mvgr-preview/
 
-> Access is strictly restricted to the **two approved emails** via **Cloudflare Access One-time PIN (email OTP)**. Anyone else is blocked at the Cloudflare Access login screen (`flat-feather-f07a.cloudflareaccess.com`).
-
----
-
-## How to Open the Preview
-
-### Option 1 — Online Link (Works on Phones & Laptops)
-1. Open **https://mvgr-preview.pages.dev/**.
-2. Enter your approved email address on the Cloudflare Access screen.
-3. Enter the 6-digit **One-time PIN** sent to your inbox (valid for 24 hours).
-
-### Option 2 — Local Offline Copy (From This Private Repo)
-1. Click **`<> Code`** → **`Download ZIP`** and extract it.
-2. Double-click **`index.html`** in Chrome, Edge, or Safari *(keep `ic_splash_logo.png` in the same folder).*
+> Static web simulation populated with real institutional data from `MvgrData.kt` and the official MVGR R24M syllabus/regulations copy (with personal student beta tester email addresses removed).
 
 ---
 
@@ -41,14 +28,26 @@ Private interactive browser preview of the redesigned **MVGR College of Engineer
 
 ---
 
+## Run Locally
+
+Open `index.html` directly in a browser, or run:
+
+```bash
+python -m http.server 4173
+```
+
+Then visit `http://127.0.0.1:4173/`.
+
+---
+
 ## Files
 
 | File | Purpose |
 | :--- | :--- |
 | `index.html` | Self-contained interactive preview (HTML, CSS, JS, and embedded sanitized data) |
 | `ic_splash_logo.png` | MVGR institutional crest used in the header and splash preview |
-| `.nojekyll` | Static-site marker |
-| `README.md` | Access instructions, features, and R24M notes |
+| `.nojekyll` | Ensures GitHub Pages serves static files cleanly |
+| `README.md` | Project overview, features, and R24M notes |
 
 ---
 
