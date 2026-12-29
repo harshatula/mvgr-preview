@@ -2,20 +2,22 @@
 
 Private interactive browser preview of the redesigned **MVGR College of Engineering (Autonomous)** native Android Jetpack Compose app (`com.aswin.mvgr`, `v1.0.16`).
 
-> Access is restricted to repository collaborators only. GitHub does not render `.html` files inline or keep GitHub Pages private on GitHub Free/Pro—follow the steps below to open the preview locally in any browser.
+**Private Live Preview (Cloudflare Access):** https://mvgr-preview.pages.dev/
+
+> Access is strictly restricted to the **two approved emails** via **Cloudflare Access One-time PIN (email OTP)**. Anyone else is blocked at the Cloudflare Access login screen (`flat-feather-f07a.cloudflareaccess.com`).
 
 ---
 
-## How to View the Preview (Collaborators)
+## How to Open the Preview
 
-1. Click **`<> Code`** (green button above) → **`Download ZIP`**.
-2. Extract/unzip the folder.
-3. Double-click **`index.html`** to open the interactive preview directly in Chrome, Edge, or Safari.
-   *(Or run `python -m http.server 4173` inside the extracted folder and open `http://127.0.0.1:4173/`.)*
+### Option 1 — Online Link (Works on Phones & Laptops)
+1. Open **https://mvgr-preview.pages.dev/**.
+2. Enter your approved email address on the Cloudflare Access screen.
+3. Enter the 6-digit **One-time PIN** sent to your inbox (valid for 24 hours).
 
-> Keep `ic_splash_logo.png` in the same folder as `index.html` so the MVGR crest loads properly.
-
-*(Want a private clickable link that opens on a phone without downloading? Connect this private repo to **Cloudflare Pages** and protect it with **Cloudflare Access** free tier—allowlisting only your and your collaborator's email addresses.)*
+### Option 2 — Local Offline Copy (From This Private Repo)
+1. Click **`<> Code`** → **`Download ZIP`** and extract it.
+2. Double-click **`index.html`** in Chrome, Edge, or Safari *(keep `ic_splash_logo.png` in the same folder).*
 
 ---
 
@@ -45,8 +47,8 @@ Private interactive browser preview of the redesigned **MVGR College of Engineer
 | :--- | :--- |
 | `index.html` | Self-contained interactive preview (HTML, CSS, JS, and embedded sanitized data) |
 | `ic_splash_logo.png` | MVGR institutional crest used in the header and splash preview |
-| `.nojekyll` | Static-site marker (kept in case Pages/static hosting is used later) |
-| `README.md` | Viewing instructions, features, and R24M notes |
+| `.nojekyll` | Static-site marker |
+| `README.md` | Access instructions, features, and R24M notes |
 
 ---
 
